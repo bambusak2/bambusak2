@@ -4,13 +4,13 @@
    <style>
         rect {
       fill: green;
-      stroke: maroon;
+      stroke: green;
       stroke-width: 2px;
         }
    </style>
 
-       <h3> a </h3>
-      <rect x="200" y="100" width="600" height="300"/>
+       <h3> b </h3>
+      <rect x="200" y="100" width="100%" height="100%" fill="green"/>
   </div>
 
  </foreignObject>
