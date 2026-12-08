@@ -1,5 +1,5 @@
 <a href="https://www.abuseipdb.com/user/381167" title="AbuseIPDB is an IP address blacklist for webmasters and sysadmins to report IP addresses engaging in abusive behavior on their networks">
-  <img src="https://www.abuseipdb.com/contributor/381167.svg" alt="AbuseIPDB Contributor Badge" width="329" height="82" style="height: auto;">
+  <img src="https://www.abuseipdb.com/contributor/381167.svg?theme=dark" alt="AbuseIPDB Contributor Badge" width="329" height="82" style="height: auto;">
 </a>
 
 
