@@ -1,8 +1,6 @@
-<div align="center">
- <a class="link" href="https://github.com/bambusak2/bambusak2/header.svg">
-  <img class="image" src="header.svg" alt="Click to see the source">
- </a>
-</div>
+<a href="https://www.abuseipdb.com/user/381167" title="AbuseIPDB is an IP address blacklist for webmasters and sysadmins to report IP addresses engaging in abusive behavior on their networks">
+  <img src="https://www.abuseipdb.com/contributor/381167.svg" alt="AbuseIPDB Contributor Badge" width="329" height="82" style="height: auto;">
+</a>
 
 
 <!--
